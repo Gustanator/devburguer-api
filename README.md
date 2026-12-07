@@ -2,6 +2,7 @@
 
 API desenvolvida como parte do projeto de conclusão do curso **DevClub**, focada em simular o backend de um sistema de pedidos para uma hamburgueria.
 
+**DISCLAIMER: Essa API foi escrita pelo [Luan Rebuli](https://github.com/LuanRebuli), eu apenas estou utilzando para fazer o meu front-end (quero ser dev front-end, não back-end)**
 ---
 
 ## 🧾 Descrição
@@ -89,9 +90,3 @@ Este projeto foi desenvolvido como parte prática da formação em backend do **
 - Manipulação de dados em memória
 - Organização de código com middlewares e rotas
 - Métodos HTTP e boas práticas REST
-
----
-
-## 👨‍💻 Desenvolvido por
-
-[Luan Rebuli](https://github.com/LuanRebuli)
